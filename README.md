@@ -81,3 +81,6 @@ Os dados brutos (`.json`) são armazenados localmente em `data/raw/`. Em seguida
 
 
 *Exemplo de uso dos filtros interativos na barra lateral (slider de intervalo de anos e seletor de indicador) para explorar recortes específicos da série histórica.*
+
+## 7. Vídeo de Apresentação
+Link: https://youtu.be/04XQIxWbRAg
